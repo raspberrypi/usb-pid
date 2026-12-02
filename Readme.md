@@ -386,4 +386,5 @@ Vendor-ID = 0x2E8A
 | 0x1192 | Learnweaver Pty Ltd | USB HID game controller / keyboard / MIDI with a CDC serial config interface (4 PIDs, one per USB mode) |  |
 | 0x1196 | D&T inc. | LM-S100 | Not available yet. We will provide the product link by email once it is published. |
 | 0x1197 | Goney Global Industries Oy | Undertow | https://www.ferryislandmodular.com/products/undertow |
+| 0x1199 | Flighthouse Engineering LLC | High Frequency Magnet Controller | https://github.com/rohanFHE/HFMC |
  |
