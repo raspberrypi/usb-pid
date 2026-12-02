@@ -387,4 +387,5 @@ Vendor-ID = 0x2E8A
 | 0x1196 | D&T inc. | LM-S100 | Not available yet. We will provide the product link by email once it is published. |
 | 0x1197 | Goney Global Industries Oy | Undertow | https://www.ferryislandmodular.com/products/undertow |
 | 0x1199 | Flighthouse Engineering LLC | High Frequency Magnet Controller | https://github.com/rohanFHE/HFMC |
+| 0x119A | James O'Hare | FS-2 | https://dubresearch.github.io/?product=fs2 |
  |
