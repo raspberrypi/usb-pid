@@ -384,4 +384,5 @@ Vendor-ID = 0x2E8A
 | 0x118F | IBL Core | Zeitgeist |  |
 | 0x1191 | TNK LAB CO., LTD. | TNK Scope | https://tnklab.co.th/products/product_tnk_scope.html |
 | 0x1192 | Learnweaver Pty Ltd | USB HID game controller / keyboard / MIDI with a CDC serial config interface (4 PIDs, one per USB mode) |  |
+| 0x1196 | D&T inc. | LM-S100 | Not available yet. We will provide the product link by email once it is published. |
  |
