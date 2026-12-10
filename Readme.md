@@ -388,4 +388,5 @@ Vendor-ID = 0x2E8A
 | 0x1197 | Goney Global Industries Oy | Undertow | https://www.ferryislandmodular.com/products/undertow |
 | 0x1199 | Flighthouse Engineering LLC | High Frequency Magnet Controller | https://github.com/rohanFHE/HFMC |
 | 0x119A | James O'Hare | FS-2 | https://dubresearch.github.io/?product=fs2 |
+| 0x119F | AutomataNexus LLC | NexusTap USB | NexusTap.AutomataNexus.com |
  |
