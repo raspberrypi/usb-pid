@@ -390,4 +390,5 @@ Vendor-ID = 0x2E8A
 | 0x119A | James O'Hare | FS-2 | https://dubresearch.github.io/?product=fs2 |
 | 0x119F | AutomataNexus LLC | NexusTap USB | NexusTap.AutomataNexus.com |
 | 0x11A2 | Retro Frog | PICOPAK SMS |  |
+| 0x11A3 | XingJue | OneGrid | https://onegrid.506173.com/ |
  |
