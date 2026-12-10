@@ -396,4 +396,5 @@ Vendor-ID = 0x2E8A
 | 0x11A2 | Retro Frog | PICOPAK SMS |  |
 | 0x11A3 | XingJue | OneGrid | https://onegrid.506173.com/ |
 | 0x11A7 | Anastasios Kaltakis | PlugnPwn | https://plugnpwn.io |
+| 0x11A8 | Sensory Electronics Limited | Companion LTE | https://www.sensoryelectronics.com |
  |
