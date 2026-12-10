@@ -393,5 +393,6 @@ Vendor-ID = 0x2E8A
 | 0x119F | AutomataNexus LLC | NexusTap USB | NexusTap.AutomataNexus.com |
 | 0x11A2 | Retro Frog | PICOPAK SMS |  |
 | 0x11A3 | XingJue | OneGrid | https://onegrid.506173.com/ |
+| 0x11A4 | HAITrace LAB | USB to multi-protocol device |  |
 | 0x11A7 | Anastasios Kaltakis | PlugnPwn | https://plugnpwn.io |
  |
