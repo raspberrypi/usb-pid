@@ -45,6 +45,7 @@ Vendor-ID = 0x2E8A
 | 0x0011 | Raspberry Pi | Raspberry Pi 500+ QMK keyboard firmware | https://github.com/raspberrypi/vial-qmk |
 | 0x0012 | Raspberry Pi | | |
 | 0x0013 | Raspberry Pi | Raspberry Pi USB Ethernet gadget | |
+| 0x0014 | Raspberry Pi | | |
 | 0x0030 | Raspberry Pi | Raspberry Pi USB 3.0 Flash Drive | [Flash Drive](https://www.raspberrypi.com/documentation/accessories/usb.html#flashdrive) |
 | **Commercial** ||||
 | **0x1000 - 0x1fff** ||||
