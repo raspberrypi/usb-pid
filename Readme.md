@@ -391,6 +391,7 @@ Vendor-ID = 0x2E8A
 | 0x1199 | Flighthouse Engineering LLC | High Frequency Magnet Controller | https://github.com/rohanFHE/HFMC |
 | 0x119A | James O'Hare | FS-2 | https://dubresearch.github.io/?product=fs2 |
 | 0x119F | AutomataNexus LLC | NexusTap USB | NexusTap.AutomataNexus.com |
+| 0x119B | Out of Sim (Trgovina po internetu, Luka Bizjak Out of Marbles, s.p.) | Out of Sim Collective X1 | https://outofsim.com/product/collective-x1-head/ |
 | 0x11A2 | Retro Frog | PICOPAK SMS |  |
 | 0x11A3 | XingJue | OneGrid | https://onegrid.506173.com/ |
 | 0x11A7 | Anastasios Kaltakis | PlugnPwn | https://plugnpwn.io |
