@@ -401,4 +401,5 @@ Vendor-ID = 0x2E8A
 | 0x11A7 | Anastasios Kaltakis | PlugnPwn | https://plugnpwn.io |
 | 0x11A8 | Sensory Electronics Limited | Companion LTE | https://www.sensoryelectronics.com |
 | 0x11AA | WolfSmart.IO LLC | WolfKeyHID | https://hid.wolfsmart.io |
+| 0x11B2 | number025 | QuizPad |  |
  |
