@@ -405,4 +405,5 @@ Vendor-ID = 0x2E8A
 | 0x11B5 | Tracesense | Tracesense Data Logger | https://tracesense.io/ |
 | 0x11B7 | FibreCode GmbH | FC450 |  |
 | 0x11B8 | Yuri Tominaga(individual developer) | Pico2UltraHiResUSBDDC | https://github.com/ArqAlice/Pico2UltraHiResUSBDDC |
+| 0x11BB | Tevrik Nigeria Limited (RC 9838023) | Tevrik | https://tevrik.org |
  |
