@@ -408,4 +408,4 @@ Vendor-ID = 0x2E8A
 | 0x11BB | Tevrik Nigeria Limited (RC 9838023) | Tevrik | https://tevrik.org |
 | 0x11BC | Scitus Solutions Ltd. | Scitus Post-Quantum Key | https://scitus.ca/services/post-quantum/key |
 | 0x11BD | Prodical Solutions & Consulting LLC | ALICE |  |
- |
+| 0x11BE | TsungYu Tsai (individual developer) | RP2350A USB HID Security Dongle | Reserved (pending release) |
